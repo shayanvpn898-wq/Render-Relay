@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "HTTP relay for Render.com",
   "main": "server.js",
+  "type": "module",
   "scripts": {
     "start": "node server.js"
   },
